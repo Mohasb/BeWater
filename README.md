@@ -6,6 +6,8 @@ Web (PWA, pensada sobre todo para móvil) de **deportes de agua**: previsión de
 
 Angular 22 · Supabase (Postgres + Auth + Storage + Edge Functions) · Open-Meteo · OpenStreetMap/Leaflet · GitHub Pages.
 
+**Web publicada:** https://mohasb.github.io/BeWater/ · Desarrollada con ayuda de Claude Code.
+
 ---
 
 ## Qué incluye
